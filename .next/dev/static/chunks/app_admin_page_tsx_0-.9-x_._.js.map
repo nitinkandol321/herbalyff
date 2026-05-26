@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/ritik/Desktop/herbal-products-%26-wellness-hub%20%281%29/app/admin/page.tsx"],"sourcesContent":["'use client';\n\nimport { useEffect, useState } from 'react';\nimport App from '../../src/App';\n\nexport default function AdminPage() {\n  const [mounted, setMounted] = useState(false);\n\n  useEffect(() => {\n    setMounted(true);\n  }, []);\n\n  if (!mounted) {\n    return (\n      <div className=\"min-h-screen bg-stone-50 flex items-center justify-center\">\n        <div className=\"text-stone-400 font-sans text-sm animate-pulse\">\n          Loading Admin Dashboard...\n        </div>\n      </div>\n    );\n  }\n\n  return <App initialTab=\"admin-blog\" />;\n}\n"],"names":["AdminPage","mounted","setMounted","className","initialTab"],"mappings":";;;;;AAEA;AACA;;;AAHA;;;AAKe,SAASA;;IACtB,MAAM,CAACC,SAASC,WAAW,GAAG,IAAA,yKAAQ,EAAC;IAEvC,IAAA,0KAAS;+BAAC;YACRA,WAAW;QACb;8BAAG,EAAE;IAEL,IAAI,CAACD,SAAS;QACZ,qBACE,6LAAC;YAAIE,WAAU;sBACb,cAAA,6LAAC;gBAAIA,WAAU;0BAAiD;;;;;;;;;;;IAKtE;IAEA,qBAAO,6LAAC,yHAAG;QAACC,YAAW;;;;;;AACzB;GAlBwBJ;KAAAA"}}]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "herballyf",
+  "description": "Premium shop for Moringa powder, capsules, and tea leaves. Includes a wellness blog, active cart, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
